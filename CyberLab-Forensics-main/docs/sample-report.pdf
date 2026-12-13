@@ -1,0 +1,505 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Title (CyberLab static analysis report - notes.txt - CL-20261213-352754) /Subject (Static analysis report; specimen not executed) /Creator (CyberLab Forensics Workbench) /Producer (CyberLab PDF writer) /CreationDate (D:20261213092336Z) >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6213 >>
+stream
+0.06 0.09 0.12 rg 36.00 748.00 523.00 64.00 re f
+0.80 0.18 0.27 rg 36.00 748.00 7.00 64.00 re f
+BT /F2 16 Tf 1 1 1 rg 54.00 786.00 Td (CYBERLAB STATIC ANALYSIS REPORT) Tj ET
+BT /F1 8 Tf 0.62 0.90 0.80 rg 54.00 770.00 Td (Examination CL-20261213-352754   |   NOT EXECUTED   |   indicator concern: High \(rule-based triage, not a verdict\)) Tj ET
+BT /F1 8 Tf 0.62 0.70 0.75 rg 54.00 757.00 Td (Case: Sample case \(synthetic\) \(CASE-SAMPLE-001\)   |   2026-12-13T09:23:36.389Z) Tj ET
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 706.00 Td (CASE INFORMATION) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 701.00 m 547.00 701.00 l S
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 681.00 Td (Case name) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 681.00 Td (Sample case \(synthetic\)) Tj ET
+0.955 0.965 0.975 rg 48.00 655.00 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 662.50 Td (Case reference) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 662.50 Td (CASE-SAMPLE-001) Tj ET
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 644.00 Td (Examination ID) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 644.00 Td (CL-20261213-352754) Tj ET
+0.955 0.965 0.975 rg 48.00 618.00 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 625.50 Td (Examination date and time) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 625.50 Td (12/13/2026, 9:23:36 AM \(UTC 2026-12-13T09:23:36.389Z\)) Tj ET
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 607.00 Td (Report generated) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 607.00 Td (2026-12-13T09:23:36.391Z \(UTC\)) Tj ET
+0.955 0.965 0.975 rg 48.00 581.00 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 588.50 Td (Specimen source) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 588.50 Td (local file) Tj ET
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 570.00 Td (Execution status) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 570.00 Td (NOT EXECUTED \(static analysis only\)) Tj ET
+0.955 0.965 0.975 rg 48.00 544.00 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 551.50 Td (Tool) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 551.50 Td (CyberLab Forensics Workbench 5.3.0, rule set indicator-rules-2) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 544.00 m 547.00 544.00 l S
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 516.00 Td (SUMMARY OF ASSESSMENT) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 511.00 m 547.00 511.00 l S
+BT /F1 9.2 Tf 0.10 0.12 0.15 rg 48.00 492.80 Td (High indicator concern. 11 indicator\(s\) \(5 high, 4 medium, 2 low severity\) and 6 corroborating combination\(s\). This is a) Tj ET
+BT /F1 9.2 Tf 0.10 0.12 0.15 rg 48.00 480.00 Td (rule-based triage of static clues, not a verdict and not a malware probability.) Tj ET
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 461.40 Td (Indicator concern) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 461.40 Td (High) Tj ET
+0.955 0.965 0.975 rg 48.00 435.40 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 442.90 Td (Indicators) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 442.90 Td (11 \(5 high, 4 medium, 2 low severity; 9 moderate and 2 weak signals\)) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 435.40 m 547.00 435.40 l S
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 407.40 Td (SPECIMEN IDENTIFICATION) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 402.40 m 547.00 402.40 l S
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 382.40 Td (File name) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 382.40 Td (notes.txt) Tj ET
+0.955 0.965 0.975 rg 48.00 356.40 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 363.90 Td (File size) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 363.90 Td (4.00 KB \(4096 bytes\)) Tj ET
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 345.40 Td (Extension) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 345.40 Td (.txt) Tj ET
+0.955 0.965 0.975 rg 48.00 319.40 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 326.90 Td (Declared MIME type) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 326.90 Td (text/plain \(reported by the browser, not verified\)) Tj ET
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 308.40 Td (Identified format) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 308.40 Td (Windows PE executable \(EXE / DLL / SYS\)) Tj ET
+0.955 0.965 0.975 rg 48.00 282.40 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 289.90 Td (Identification confidence) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 289.90 Td (verified. MZ header at offset 0 and PE signature at 0x80.) Tj ET
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 271.40 Td (Extension check) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 271.40 Td (.txt suggests text, but the content has a Windows PE executable \(EXE / DLL / SYS\)) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 259.90 Td (signature.) Tj ET
+0.955 0.965 0.975 rg 48.00 235.40 499.00 17.00 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 241.40 Td (First bytes) Tj ET
+BT /F3 7.6 Tf 0.10 0.12 0.15 rg 186.00 241.40 Td (4d 5a 00 00 00 00 00 00 00 00 00 00 00 00 00 00) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 235.40 m 547.00 235.40 l S
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 207.40 Td (CRYPTOGRAPHIC FINGERPRINTS) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 202.40 m 547.00 202.40 l S
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 182.40 Td (SHA-256) Tj ET
+BT /F3 7.6 Tf 0.10 0.12 0.15 rg 186.00 182.40 Td (3527548e266c9bfc95c8fe0fc1a916d442f22181d95f2e4a89d5e660155121f5) Tj ET
+0.955 0.965 0.975 rg 48.00 159.40 499.00 17.00 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 165.40 Td (SHA-1) Tj ET
+BT /F3 7.6 Tf 0.10 0.12 0.15 rg 186.00 165.40 Td (32230a7c565f085057046db1e7302f831d82305f) Tj ET
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 148.40 Td (SHA-512) Tj ET
+BT /F3 7.6 Tf 0.10 0.12 0.15 rg 186.00 148.40 Td (c7d786bc963e34dcf418241f01fe12f5d318cd74240ae234f764a6c34c94c6b76c655d5522cb4) Tj ET
+BT /F3 7.6 Tf 0.10 0.12 0.15 rg 186.00 138.40 Td (ed2ad9613b43bfedc71ef5073912f87ab600b2709380679e117) Tj ET
+0.955 0.965 0.975 rg 48.00 113.90 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 121.40 Td (Method) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 121.40 Td (Web Crypto API) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 113.90 m 547.00 113.90 l S
+0.80 0.84 0.86 RG 0.5 w 48.00 38.00 m 547.00 38.00 l S
+BT /F1 7 Tf 0.38 0.42 0.46 rg 48.00 26.00 Td (CyberLab Forensics Workbench - static analysis only - not a verdict) Tj ET
+BT /F1 7.5 Tf 0.38 0.42 0.46 rg 508.06 26.00 Td (Page 1 of 6) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 7181 >>
+stream
+BT /F1 7.5 Tf 0.38 0.42 0.46 rg 48.00 794.00 Td (CyberLab static analysis report - CL-20261213-352754) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 789.00 m 547.00 789.00 l S
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 750.00 Td (ANALYSIS METHODOLOGY) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 745.00 m 547.00 745.00 l S
+0.04 0.45 0.38 rg 52.00 728.50 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 727.00 Td (The specimen was read into memory in the analyst's browser as inert bytes. It was not executed, opened, rendered or) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 714.50 Td (uploaded.) Tj ET
+0.04 0.45 0.38 rg 52.00 702.00 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 700.50 Td (Cryptographic fingerprints \(SHA-256, plus SHA-1 and SHA-512 where the browser provides them\) were calculated over) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 688.00 Td (the complete file.) Tj ET
+0.04 0.45 0.38 rg 52.00 675.50 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 674.00 Td (The format was identified from magic bytes and, where possible, validated against internal structure. The file extension) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 661.50 Td (was then compared with the identified format.) Tj ET
+0.04 0.45 0.38 rg 52.00 649.00 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 647.50 Td (Shannon entropy was estimated per block and for the whole file. Entropy is a hint about compression or encryption and) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 635.00 Td (is never treated as proof of malicious content.) Tj ET
+0.04 0.45 0.38 rg 52.00 622.50 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 621.00 Td (Printable ASCII and UTF-16LE strings were extracted. Keyword, URL and IPv4 patterns were matched with) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 608.50 Td (word-boundary rules, and benign look-alikes \(namespaces, documentation addresses, version numbers, private) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 596.00 Td (ranges\) were filtered out.) Tj ET
+0.04 0.45 0.38 rg 52.00 583.50 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 582.00 Td (PE, ELF and ZIP container structures were parsed with bounds checking where applicable, and format-specific integrity) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 569.50 Td (checks were run.) Tj ET
+0.04 0.45 0.38 rg 52.00 557.00 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 555.50 Td (Each indicator was classed as a weak or moderate signal. Only corroborating combinations of independent evidence) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 543.00 Td (can raise the assessment above Moderate, following the published rule set.) Tj ET
+0.04 0.45 0.38 rg 52.00 530.50 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 529.00 Td (Behavior hypotheses were inferred from the detected indicators and given a low, moderate or high confidence label) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 516.50 Td (under documented rules. They are hypotheses, not observations.) Tj ET
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 489.50 Td (FILE METADATA AND STRUCTURE) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 484.50 m 547.00 484.50 l S
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 464.50 Td (Integrity: PE section bounds) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 464.50 Td ([ok] All section raw data lies inside the file.) Tj ET
+0.955 0.965 0.975 rg 48.00 438.50 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 446.00 Td (PE header) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 446.00 Td (unknown, 0x0, 0) Tj ET
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 427.50 Td (PE claimed timestamp) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 427.50 Td (not set \(set by the builder; not trustworthy\)) Tj ET
+0.955 0.965 0.975 rg 48.00 401.50 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 409.00 Td (PE sections) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 409.00 Td (none parsed) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 401.50 m 547.00 401.50 l S
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 373.50 Td (ENTROPY) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 368.50 m 547.00 368.50 l S
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 348.50 Td (Whole-file entropy) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 348.50 Td (0.658 bits per byte \(maximum 8\). Very low - highly repetitive) Tj ET
+0.955 0.965 0.975 rg 48.00 322.50 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 330.00 Td (Blocks) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 330.00 Td (16 blocks of 256 bytes; lowest 0.00, highest 4.79) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 322.50 m 547.00 322.50 l S
+BT /F1 8 Tf 0.38 0.42 0.46 rg 48.00 308.50 Td (Entropy per block across the file \(0 to 8 bits per byte\)) Tj ET
+0.955 0.965 0.975 rg 72.00 236.50 465.00 64.00 re f
+BT /F1 6.5 Tf 0.38 0.42 0.46 rg 60.00 295.50 Td (8) Tj ET
+BT /F1 6.5 Tf 0.38 0.42 0.46 rg 60.00 265.50 Td (4) Tj ET
+BT /F1 6.5 Tf 0.38 0.42 0.46 rg 60.00 234.50 Td (0) Tj ET
+0.15 0.60 0.50 rg 72.40 236.50 28.26 1.47 re f
+0.15 0.60 0.50 rg 101.46 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 130.53 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 159.59 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 188.65 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 217.71 236.50 28.26 9.70 re f
+0.15 0.60 0.50 rg 246.78 236.50 28.26 38.28 re f
+0.15 0.60 0.50 rg 275.84 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 304.90 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 333.96 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 363.02 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 392.09 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 421.15 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 450.21 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 479.27 236.50 28.26 0.80 re f
+0.15 0.60 0.50 rg 508.34 236.50 28.26 0.80 re f
+0.85 0.20 0.25 RG 0.9 w 72.00 294.10 m 537.00 294.10 l S
+BT /F1 6.5 Tf 0.38 0.42 0.46 rg 72.00 226.50 Td (start of file) Tj ET
+BT /F1 6.5 Tf 0.38 0.42 0.46 rg 501.00 226.50 Td (end of file) Tj ET
+BT /F1 6.5 Tf 0.38 0.42 0.46 rg 194.50 226.50 Td (red line: 7.2 bits/byte, typical of compressed or encrypted data) Tj ET
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 194.50 Td (EXTRACTED STRINGS SUMMARY) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 189.50 m 547.00 189.50 l S
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 169.50 Td (Printable strings) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 169.50 Td (1 \(ASCII and UTF-16LE, 5+ characters\); 1 retained for browsing) Tj ET
+0.955 0.965 0.975 rg 48.00 143.50 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 151.00 Td (Keyword groups matched) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 151.00 Td (9 term\(s\)) Tj ET
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 132.50 Td (URLs) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 132.50 Td (1 total; 0 external, 0 with an IP-address host, 1 namespace or example URLs ignored) Tj ET
+0.955 0.965 0.975 rg 48.00 106.50 499.00 18.50 re f
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 114.00 Td (IPv4 addresses) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 114.00 Td (1 found; 0 public-looking, 1 reserved, private or version-like ignored) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 106.50 m 547.00 106.50 l S
+0.80 0.84 0.86 RG 0.5 w 48.00 38.00 m 547.00 38.00 l S
+BT /F1 7 Tf 0.38 0.42 0.46 rg 48.00 26.00 Td (CyberLab Forensics Workbench - static analysis only - not a verdict) Tj ET
+BT /F1 7.5 Tf 0.38 0.42 0.46 rg 508.06 26.00 Td (Page 2 of 6) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 6682 >>
+stream
+BT /F1 7.5 Tf 0.38 0.42 0.46 rg 48.00 794.00 Td (CyberLab static analysis report - CL-20261213-352754) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 789.00 m 547.00 789.00 l S
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 750.00 Td (RISK ASSESSMENT AND REASONING) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 745.00 m 547.00 745.00 l S
+BT /F2 8.2 Tf 0.25 0.30 0.35 rg 54.00 725.00 Td (Assessment) Tj ET
+BT /F1 8.8 Tf 0.10 0.12 0.15 rg 186.00 725.00 Td (High indicator concern \(rule-based triage; not a verdict\)) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 717.50 m 547.00 717.50 l S
+0.04 0.45 0.38 rg 52.00 704.00 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 702.50 Td (11 indicator\(s\): 5 high, 4 medium, 2 low severity.) Tj ET
+0.04 0.45 0.38 rg 52.00 690.00 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 688.50 Td (9 moderate-strength signal\(s\) and 2 weak signal\(s\).) Tj ET
+0.04 0.45 0.38 rg 52.00 676.00 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 674.50 Td (Corroborating combination\(s\): Download and execute pattern \(supported\); Encoded or obfuscated command execution) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 662.00 Td (\(supported\); Persistence together with execution \(supported\); Process injection API chain \(strong\); Credential-related) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 649.50 Td (strings with network capability \(supported\); Executable disguised by its name \(supported\).) Tj ET
+0.04 0.45 0.38 rg 52.00 637.00 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 635.50 Td (Tier rule applied: High - A strong combination \(every part includes a high-severity indicator\), or two or more) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 623.00 Td (combinations of which at least one involves a high-severity indicator.) Tj ET
+BT /F2 9.2 Tf 0.20 0.26 0.32 rg 48.00 603.00 Td (Corroborating combinations of evidence) Tj ET
+0.04 0.45 0.38 rg 52.00 587.50 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 586.00 Td (Download and execute pattern [supported]) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 572.60 Td (Fetching remote content and running commands are the two halves of a typical dropper or loader.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 561.20 Td (Retrieves remote content: URLDownloadToFile API name) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 549.80 Td (Runs commands or interpreters: PowerShell reference; Command shell reference; Regsvr32 reference) Tj ET
+0.04 0.45 0.38 rg 52.00 539.30 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 537.80 Td (Encoded or obfuscated command execution [supported]) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 524.40 Td (Hiding a command in an encoded blob and then running it is a common way to evade simple inspection.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 513.00 Td (Encodes or decodes content: PowerShell encoded command flag) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 501.60 Td (Runs commands or interpreters: PowerShell reference; Command shell reference; Regsvr32 reference) Tj ET
+0.04 0.45 0.38 rg 52.00 491.10 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 489.60 Td (Persistence together with execution [supported]) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 476.20 Td (Code that can run and also references ways to restart itself is consistent with persistent malware.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 464.80 Td (Startup or scheduling reference: Scheduled task utility) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 453.40 Td (Executable or command-running content: Executable file structure; PowerShell reference; Command shell reference; Regsvr32) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 442.00 Td (reference) Tj ET
+0.04 0.45 0.38 rg 52.00 431.50 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 430.00 Td (Process injection API chain [strong]) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 416.60 Td (Writing memory and then starting a remote thread is the classic code-injection sequence.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 405.20 Td (Writes into another process: WriteProcessMemory API name) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 393.80 Td (Starts a thread in another process: CreateRemoteThread API name) Tj ET
+0.04 0.45 0.38 rg 52.00 383.30 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 381.80 Td (Credential-related strings with network capability [supported]) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 368.40 Td (Capturing credentials is most harmful when the data can also be sent somewhere.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 357.00 Td (Credential or input-capture strings: Keylogging term) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 345.60 Td (Network or download strings: URLDownloadToFile API name) Tj ET
+0.04 0.45 0.38 rg 52.00 335.10 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 333.60 Td (Executable disguised by its name [supported]) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 320.20 Td (A program presented as a document, image or text file is a standard social-engineering trick.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 308.80 Td (Deceptive file name or extension: Extension does not match file signature) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 297.40 Td (Executable structure: Executable file structure) Tj ET
+BT /F2 9.2 Tf 0.20 0.26 0.32 rg 48.00 279.40 Td (Reasons for uncertainty) Tj ET
+0.04 0.45 0.38 rg 52.00 263.90 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 262.40 Td (Some string indicators rest on a single match with no way to tell how the text is used.) Tj ET
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 235.40 Td (DETECTED INDICATORS AND SUPPORTING EVIDENCE) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 230.40 m 547.00 230.40 l S
+0.975 0.98 0.985 rg 48.00 144.80 499.00 70.60 re f
+0.80 0.18 0.27 rg 48.00 144.80 4.00 70.60 re f
+0.80 0.18 0.27 rg 60.00 200.40 27.76 11.00 re f
+BT /F2 7 Tf 1 1 1 rg 65.00 202.90 Td (HIGH) Tj ET
+BT /F1 7.4 Tf 0.38 0.42 0.46 rg 95.76 202.90 Td (moderate signal  |  Naming) Tj ET
+BT /F2 10 Tf 0.10 0.12 0.15 rg 60.00 179.40 Td (Extension does not match file signature) Tj ET
+BT /F1 8.6 Tf 0.10 0.12 0.15 rg 60.00 167.80 Td (Evidence: .txt suggests text, but the content has a Windows PE executable \(EXE / DLL / SYS\) signature.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 156.60 Td (Why it may matter: Files whose content differs from their extension may be disguised, or may simply be misnamed.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 145.60 Td (Benign explanations: Renamed or mis-saved files are common.) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 38.00 m 547.00 38.00 l S
+BT /F1 7 Tf 0.38 0.42 0.46 rg 48.00 26.00 Td (CyberLab Forensics Workbench - static analysis only - not a verdict) Tj ET
+BT /F1 7.5 Tf 0.38 0.42 0.46 rg 508.06 26.00 Td (Page 3 of 6) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 6963 >>
+stream
+BT /F1 7.5 Tf 0.38 0.42 0.46 rg 48.00 794.00 Td (CyberLab static analysis report - CL-20261213-352754) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 789.00 m 547.00 789.00 l S
+0.975 0.98 0.985 rg 48.00 691.80 499.00 80.20 re f
+0.80 0.18 0.27 rg 48.00 691.80 4.00 80.20 re f
+0.80 0.18 0.27 rg 60.00 757.00 27.76 11.00 re f
+BT /F2 7 Tf 1 1 1 rg 65.00 759.50 Td (HIGH) Tj ET
+BT /F1 7.4 Tf 0.38 0.42 0.46 rg 95.76 759.50 Td (moderate signal  |  Strings) Tj ET
+BT /F2 10 Tf 0.10 0.12 0.15 rg 60.00 736.00 Td (WriteProcessMemory API name) Tj ET
+BT /F1 8.6 Tf 0.10 0.12 0.15 rg 60.00 724.40 Td (Evidence: "writeprocessmemory" found 1x. First at offset 0x659.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 713.20 Td (Why it may matter: Writes into another process, a technique associated with injection. Context is unknown.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 702.20 Td (Benign explanations: Matching text alone does not show that anything is executed.) Tj ET
+BT /F3 7.2 Tf 0.15 0.30 0.28 rg 66.00 692.20 Td (0x659  e, cmd.exe, regsvr32, schtasks /create, WriteProcessMemory, CreateRemoteThread, keylog. Fetch from) Tj ET
+0.975 0.98 0.985 rg 48.00 599.60 499.00 80.20 re f
+0.80 0.18 0.27 rg 48.00 599.60 4.00 80.20 re f
+0.80 0.18 0.27 rg 60.00 664.80 27.76 11.00 re f
+BT /F2 7 Tf 1 1 1 rg 65.00 667.30 Td (HIGH) Tj ET
+BT /F1 7.4 Tf 0.38 0.42 0.46 rg 95.76 667.30 Td (moderate signal  |  Strings) Tj ET
+BT /F2 10 Tf 0.10 0.12 0.15 rg 60.00 643.80 Td (CreateRemoteThread API name) Tj ET
+BT /F1 8.6 Tf 0.10 0.12 0.15 rg 60.00 632.20 Td (Evidence: "createremotethread" found 1x. First at offset 0x66d.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 621.00 Td (Why it may matter: Starts a thread in another process, a technique associated with injection. Context is unknown.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 610.00 Td (Benign explanations: Matching text alone does not show that anything is executed.) Tj ET
+BT /F3 7.2 Tf 0.15 0.30 0.28 rg 66.00 600.00 Td (0x66D  , schtasks /create, WriteProcessMemory, CreateRemoteThread, keylog. Fetch from https://download.ex) Tj ET
+0.975 0.98 0.985 rg 48.00 507.40 499.00 80.20 re f
+0.80 0.18 0.27 rg 48.00 507.40 4.00 80.20 re f
+0.80 0.18 0.27 rg 60.00 572.60 27.76 11.00 re f
+BT /F2 7 Tf 1 1 1 rg 65.00 575.10 Td (HIGH) Tj ET
+BT /F1 7.4 Tf 0.38 0.42 0.46 rg 95.76 575.10 Td (moderate signal  |  Strings) Tj ET
+BT /F2 10 Tf 0.10 0.12 0.15 rg 60.00 551.60 Td (Keylogging term) Tj ET
+BT /F1 8.6 Tf 0.10 0.12 0.15 rg 60.00 540.00 Td (Evidence: "keylog" found 1x. First at offset 0x681.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 528.80 Td (Why it may matter: Literal reference to keystroke logging. Context is unknown.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 517.80 Td (Benign explanations: Matching text alone does not show that anything is executed.) Tj ET
+BT /F3 7.2 Tf 0.15 0.30 0.28 rg 66.00 507.80 Td (0x681  WriteProcessMemory, CreateRemoteThread, keylog. Fetch from https://download.example.in) Tj ET
+0.975 0.98 0.985 rg 48.00 415.20 499.00 80.20 re f
+0.80 0.18 0.27 rg 48.00 415.20 4.00 80.20 re f
+0.80 0.18 0.27 rg 60.00 480.40 27.76 11.00 re f
+BT /F2 7 Tf 1 1 1 rg 65.00 482.90 Td (HIGH) Tj ET
+BT /F1 7.4 Tf 0.38 0.42 0.46 rg 95.76 482.90 Td (moderate signal  |  Strings) Tj ET
+BT /F2 10 Tf 0.10 0.12 0.15 rg 60.00 459.40 Td (PowerShell encoded command flag) Tj ET
+BT /F1 8.6 Tf 0.10 0.12 0.15 rg 60.00 447.80 Td (Evidence: "-encodedcommand" found 1x. First at offset 0x60b.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 436.60 Td (Why it may matter: Hides the command being run behind Base64. Context is unknown.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 425.60 Td (Benign explanations: Matching text alone does not show that anything is executed.) Tj ET
+BT /F3 7.2 Tf 0.15 0.30 0.28 rg 66.00 415.60 Td (0x60B  IC SAMPLE. Inert words only: powershell -EncodedCommand AAAA, URLDownloadToFile, cmd.exe, regsv) Tj ET
+0.975 0.98 0.985 rg 48.00 312.00 499.00 91.20 re f
+0.86 0.52 0.10 rg 48.00 312.00 4.00 91.20 re f
+0.86 0.52 0.10 rg 60.00 388.20 38.81 11.00 re f
+BT /F2 7 Tf 1 1 1 rg 65.00 390.70 Td (MEDIUM) Tj ET
+BT /F1 7.4 Tf 0.38 0.42 0.46 rg 106.81 390.70 Td (moderate signal  |  Strings) Tj ET
+BT /F2 10 Tf 0.10 0.12 0.15 rg 60.00 367.20 Td (PowerShell reference) Tj ET
+BT /F1 8.6 Tf 0.10 0.12 0.15 rg 60.00 355.60 Td (Evidence: "powershell" found 1x. First at offset 0x600.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 344.40 Td (Why it may matter: PowerShell is a legitimate admin shell that is also widely used to run downloaded or encoded commands.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 333.40 Td (Context is unknown.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 322.40 Td (Benign explanations: Matching text alone does not show that anything is executed.) Tj ET
+BT /F3 7.2 Tf 0.15 0.30 0.28 rg 66.00 312.40 Td (0x600  SYNTHETIC SAMPLE. Inert words only: powershell -EncodedCommand AAAA, URLDownloadToFile) Tj ET
+0.975 0.98 0.985 rg 48.00 219.80 499.00 80.20 re f
+0.86 0.52 0.10 rg 48.00 219.80 4.00 80.20 re f
+0.86 0.52 0.10 rg 60.00 285.00 38.81 11.00 re f
+BT /F2 7 Tf 1 1 1 rg 65.00 287.50 Td (MEDIUM) Tj ET
+BT /F1 7.4 Tf 0.38 0.42 0.46 rg 106.81 287.50 Td (moderate signal  |  Strings) Tj ET
+BT /F2 10 Tf 0.10 0.12 0.15 rg 60.00 264.00 Td (Regsvr32 reference) Tj ET
+BT /F1 8.6 Tf 0.10 0.12 0.15 rg 60.00 252.40 Td (Evidence: "regsvr32" found 1x. First at offset 0x63d.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 241.20 Td (Why it may matter: A signed Windows binary sometimes abused to run scripts or DLLs. Context is unknown.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 230.20 Td (Benign explanations: Matching text alone does not show that anything is executed.) Tj ET
+BT /F3 7.2 Tf 0.15 0.30 0.28 rg 66.00 220.20 Td (0x63D  mmand AAAA, URLDownloadToFile, cmd.exe, regsvr32, schtasks /create, WriteProcessMemory, ) Tj ET
+0.975 0.98 0.985 rg 48.00 127.60 499.00 80.20 re f
+0.86 0.52 0.10 rg 48.00 127.60 4.00 80.20 re f
+0.86 0.52 0.10 rg 60.00 192.80 38.81 11.00 re f
+BT /F2 7 Tf 1 1 1 rg 65.00 195.30 Td (MEDIUM) Tj ET
+BT /F1 7.4 Tf 0.38 0.42 0.46 rg 106.81 195.30 Td (moderate signal  |  Strings) Tj ET
+BT /F2 10 Tf 0.10 0.12 0.15 rg 60.00 171.80 Td (URLDownloadToFile API name) Tj ET
+BT /F1 8.6 Tf 0.10 0.12 0.15 rg 60.00 160.20 Td (Evidence: "urldownloadtofile" found 1x. First at offset 0x621.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 149.00 Td (Why it may matter: Windows API that downloads a file from a URL. Context is unknown.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 138.00 Td (Benign explanations: Matching text alone does not show that anything is executed.) Tj ET
+BT /F3 7.2 Tf 0.15 0.30 0.28 rg 66.00 128.00 Td (0x621   only: powershell -EncodedCommand AAAA, URLDownloadToFile, cmd.exe, regsvr32, schtasks /create, W) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 38.00 m 547.00 38.00 l S
+BT /F1 7 Tf 0.38 0.42 0.46 rg 48.00 26.00 Td (CyberLab Forensics Workbench - static analysis only - not a verdict) Tj ET
+BT /F1 7.5 Tf 0.38 0.42 0.46 rg 508.06 26.00 Td (Page 4 of 6) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 7451 >>
+stream
+BT /F1 7.5 Tf 0.38 0.42 0.46 rg 48.00 794.00 Td (CyberLab static analysis report - CL-20261213-352754) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 789.00 m 547.00 789.00 l S
+0.975 0.98 0.985 rg 48.00 691.80 499.00 80.20 re f
+0.86 0.52 0.10 rg 48.00 691.80 4.00 80.20 re f
+0.86 0.52 0.10 rg 60.00 757.00 38.81 11.00 re f
+BT /F2 7 Tf 1 1 1 rg 65.00 759.50 Td (MEDIUM) Tj ET
+BT /F1 7.4 Tf 0.38 0.42 0.46 rg 106.81 759.50 Td (moderate signal  |  Strings) Tj ET
+BT /F2 10 Tf 0.10 0.12 0.15 rg 60.00 736.00 Td (Scheduled task utility) Tj ET
+BT /F1 8.6 Tf 0.10 0.12 0.15 rg 60.00 724.40 Td (Evidence: "schtasks" found 1x. First at offset 0x647.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 713.20 Td (Why it may matter: Scheduled tasks can re-launch software repeatedly. Context is unknown.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 702.20 Td (Benign explanations: Matching text alone does not show that anything is executed.) Tj ET
+BT /F3 7.2 Tf 0.15 0.30 0.28 rg 66.00 692.20 Td (0x647  , URLDownloadToFile, cmd.exe, regsvr32, schtasks /create, WriteProcessMemory, CreateRemo) Tj ET
+0.975 0.98 0.985 rg 48.00 598.20 499.00 81.60 re f
+0.15 0.60 0.50 rg 48.00 598.20 4.00 81.60 re f
+0.15 0.60 0.50 rg 60.00 664.80 26.58 11.00 re f
+BT /F2 7 Tf 1 1 1 rg 65.00 667.30 Td (LOW) Tj ET
+BT /F1 7.4 Tf 0.38 0.42 0.46 rg 94.58 667.30 Td (weak signal  |  Structure) Tj ET
+BT /F2 10 Tf 0.10 0.12 0.15 rg 60.00 643.80 Td (Executable file structure) Tj ET
+BT /F1 8.6 Tf 0.10 0.12 0.15 rg 60.00 632.20 Td (Evidence: Windows PE executable \(EXE / DLL / SYS\) \(verified\)) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 621.00 Td (Why it may matter: Executable content can run code when launched. This is expected for software and is not evidence of) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 610.00 Td (malicious intent.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 599.00 Td (Benign explanations: Almost all software has this structure.) Tj ET
+0.975 0.98 0.985 rg 48.00 506.00 499.00 80.20 re f
+0.15 0.60 0.50 rg 48.00 506.00 4.00 80.20 re f
+0.15 0.60 0.50 rg 60.00 571.20 26.58 11.00 re f
+BT /F2 7 Tf 1 1 1 rg 65.00 573.70 Td (LOW) Tj ET
+BT /F1 7.4 Tf 0.38 0.42 0.46 rg 94.58 573.70 Td (weak signal  |  Strings) Tj ET
+BT /F2 10 Tf 0.10 0.12 0.15 rg 60.00 550.20 Td (Command shell reference) Tj ET
+BT /F1 8.6 Tf 0.10 0.12 0.15 rg 60.00 538.60 Td (Evidence: "cmd.exe" found 1x. First at offset 0x634.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 527.40 Td (Why it may matter: Programs spawn the Windows command shell for both legitimate and abusive purposes. Context is unknown.) Tj ET
+BT /F1 8.2 Tf 0.38 0.42 0.46 rg 60.00 516.40 Td (Benign explanations: Matching text alone does not show that anything is executed.) Tj ET
+BT /F3 7.2 Tf 0.15 0.30 0.28 rg 66.00 506.40 Td (0x634  EncodedCommand AAAA, URLDownloadToFile, cmd.exe, regsvr32, schtasks /create, WriteProce) Tj ET
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 478.00 Td (BEHAVIOR HYPOTHESES \(INFERRED FROM STATIC CLUES, NOT OBSERVED\)) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 473.00 m 547.00 473.00 l S
+BT /F1 9.2 Tf 0.10 0.12 0.15 rg 48.00 454.80 Td (Static analysis cannot observe behavior. Each hypothesis below is inferred from the listed indicators and carries a) Tj ET
+BT /F1 9.2 Tf 0.10 0.12 0.15 rg 48.00 442.00 Td (confidence label defined by the rules in the methodology.) Tj ET
+0.04 0.45 0.38 rg 52.00 426.90 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 425.40 Td (Execution: moderate confidence. If run or opened, the file may launch programs or shell commands.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 412.00 Td (Why this confidence: A corroborating combination \("Download and execute pattern"\) includes this category.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 400.60 Td (Supporting indicators: PowerShell reference; Command shell reference; Regsvr32 reference) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 389.20 Td (Limitation: inferred only; the specimen was not executed and this behavior was not observed.) Tj ET
+0.04 0.45 0.38 rg 52.00 378.70 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 377.20 Td (Network: moderate confidence. If run, the file may contact remote servers or download further content.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 363.80 Td (Why this confidence: A corroborating combination \("Download and execute pattern"\) includes this category.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 352.40 Td (Supporting indicators: URLDownloadToFile API name) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 341.00 Td (Limitation: inferred only; the specimen was not executed and this behavior was not observed.) Tj ET
+0.04 0.45 0.38 rg 52.00 330.50 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 329.00 Td (Persistence: moderate confidence. If run, the file may try to start again after reboot or logon.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 315.60 Td (Why this confidence: A corroborating combination \("Persistence together with execution"\) includes this category.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 304.20 Td (Supporting indicators: Scheduled task utility) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 292.80 Td (Limitation: inferred only; the specimen was not executed and this behavior was not observed.) Tj ET
+0.04 0.45 0.38 rg 52.00 282.30 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 280.80 Td (Obfuscation: moderate confidence. The file may be packed, encoded or disguised to hinder inspection or analysis.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 267.40 Td (Why this confidence: A corroborating combination \("Encoded or obfuscated command execution"\) includes this category.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 256.00 Td (Supporting indicators: Extension does not match file signature; PowerShell encoded command flag) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 244.60 Td (Limitation: inferred only; the specimen was not executed and this behavior was not observed.) Tj ET
+0.04 0.45 0.38 rg 52.00 234.10 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 232.60 Td (Process manipulation: high confidence. If run, the file may allocate memory, load code or interact with other processes.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 219.20 Td (Why this confidence: Two or more moderate-strength indicators plus the strong combination "Process injection API chain".) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 207.80 Td (Supporting indicators: WriteProcessMemory API name; CreateRemoteThread API name) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 196.40 Td (Limitation: inferred only; the specimen was not executed and this behavior was not observed.) Tj ET
+0.04 0.45 0.38 rg 52.00 185.90 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 184.40 Td (Credential access: moderate confidence. If run, the file may read credentials or capture input.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 171.00 Td (Why this confidence: A corroborating combination \("Credential-related strings with network capability"\) includes this category.) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 159.60 Td (Supporting indicators: Keylogging term) Tj ET
+BT /F1 8.4 Tf 0.38 0.42 0.46 rg 64.00 148.20 Td (Limitation: inferred only; the specimen was not executed and this behavior was not observed.) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 38.00 m 547.00 38.00 l S
+BT /F1 7 Tf 0.38 0.42 0.46 rg 48.00 26.00 Td (CyberLab Forensics Workbench - static analysis only - not a verdict) Tj ET
+BT /F1 7.5 Tf 0.38 0.42 0.46 rg 508.06 26.00 Td (Page 5 of 6) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 2987 >>
+stream
+BT /F1 7.5 Tf 0.38 0.42 0.46 rg 48.00 794.00 Td (CyberLab static analysis report - CL-20261213-352754) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 789.00 m 547.00 789.00 l S
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 750.00 Td (ANALYST NOTES) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 745.00 m 547.00 745.00 l S
+BT /F1 9.2 Tf 0.10 0.12 0.15 rg 48.00 726.80 Td (Example analyst notes. This report was generated from a synthetic specimen for documentation; no real malware was) Tj ET
+BT /F1 9.2 Tf 0.10 0.12 0.15 rg 48.00 714.00 Td (analyzed.) Tj ET
+BT /F2 10.5 Tf 0.04 0.45 0.38 rg 48.00 684.40 Td (DISCLAIMER AND LIMITATIONS) Tj ET
+0.55 0.75 0.70 RG 0.8 w 48.00 679.40 m 547.00 679.40 l S
+0.99 0.96 0.88 rg 48.00 596.40 499.00 70.00 re f
+0.86 0.60 0.10 rg 48.00 596.40 4.00 70.00 re f
+BT /F1 8.6 Tf 0.30 0.24 0.10 rg 62.00 652.40 Td (This report is the result of static analysis only. The specimen was read as inert data and was never executed, so nothing in) Tj ET
+BT /F1 8.6 Tf 0.30 0.24 0.10 rg 62.00 640.80 Td (it is observed run-time behavior. Indicators are clues produced by documented rules, the assessment is a triage aid and) Tj ET
+BT /F1 8.6 Tf 0.30 0.24 0.10 rg 62.00 629.20 Td (not a verdict, and no numeric score or malware probability is given. The absence of indicators does not show that a file is) Tj ET
+BT /F1 8.6 Tf 0.30 0.24 0.10 rg 62.00 617.60 Td (safe. Findings should be corroborated with other tools and, where appropriate, by analysis in a managed, isolated) Tj ET
+BT /F1 8.6 Tf 0.30 0.24 0.10 rg 62.00 606.00 Td (environment.) Tj ET
+0.04 0.45 0.38 rg 52.00 584.90 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 583.40 Td (Static analysis only: the specimen was never executed, so nothing here is observed run-time behavior.) Tj ET
+0.04 0.45 0.38 rg 52.00 570.90 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 569.40 Td (Pattern matching shows that text is present, not that it is used. Documentation, security tools and training material) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 556.90 Td (contain the same strings.) Tj ET
+0.04 0.45 0.38 rg 52.00 544.40 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 542.90 Td (Compressed, encrypted or packed content cannot be inspected. Finding nothing does not mean a file is safe.) Tj ET
+0.04 0.45 0.38 rg 52.00 530.40 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 528.90 Td (No signature database, reputation service or sandbox is used. The result is a rule-based triage, not a verdict and not a) Tj ET
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 516.40 Td (malware probability.) Tj ET
+0.04 0.45 0.38 rg 52.00 503.90 2.60 2.60 re f
+BT /F1 9 Tf 0.10 0.12 0.15 rg 62.00 502.40 Td (Entropy, file extensions and single keywords are treated as clues and are never treated as proof.) Tj ET
+0.80 0.84 0.86 RG 0.5 w 48.00 38.00 m 547.00 38.00 l S
+BT /F1 7 Tf 0.38 0.42 0.46 rg 48.00 26.00 Td (CyberLab Forensics Workbench - static analysis only - not a verdict) Tj ET
+BT /F1 7.5 Tf 0.38 0.42 0.46 rg 508.06 26.00 Td (Page 6 of 6) Tj ET
+endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000149 00000 n 
+0000000246 00000 n 
+0000000348 00000 n 
+0000000443 00000 n 
+0000000701 00000 n 
+0000000847 00000 n 
+0000007112 00000 n 
+0000007259 00000 n 
+0000014493 00000 n 
+0000014641 00000 n 
+0000021376 00000 n 
+0000021524 00000 n 
+0000028540 00000 n 
+0000028688 00000 n 
+0000036192 00000 n 
+0000036340 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R /Info 6 0 R >>
+startxref
+39380
+%%EOF

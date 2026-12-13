@@ -1,0 +1,14 @@
+{
+  "name": "cyberlab-forensics",
+  "version": "5.3.0",
+  "private": true,
+  "description": "Browser-based static digital forensics workbench. No backend, no dependencies.",
+  "scripts": {
+    "test": "node cyberlab-forensics/tests/run-all.js",
+    "test:e2e": "python3 cyberlab-forensics/tests/e2e.py && python3 cyberlab-forensics/tests/e2e_cases.py && python3 cyberlab-forensics/tests/e2e_static.py"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
