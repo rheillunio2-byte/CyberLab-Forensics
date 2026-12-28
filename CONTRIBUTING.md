@@ -62,8 +62,9 @@ Before starting development, ensure that you have the following tools installed:
 - **Code Editor** – Visual Studio Code or another preferred editor.
 - **Git** – Version control system.
 - **GitHub Account** – For forking the repository and submitting contributions.
-- **Node.js** – If required for automated tests or local development tools.
-- **Python** – Optional, for running a simple local HTTP server.
+- **Node.js 20 or newer** – Required to run the unit and security test suites (`npm test`). The project itself has no dependencies and no build step.
+- **Python 3** – Optional, for a simple local HTTP server, and (with Playwright and Chromium) for the browser test suites (`npm run test:e2e`).
+- **qpdf / poppler-utils** – Optional, used by the tests for independent PDF validation.
 
 Basic familiarity with the following technologies is recommended:
 
@@ -215,7 +216,7 @@ Examples include:
 - Additional categories for static indicators.
 - Clearer distinction between detected and inferred information.
 
-All behavioral interpretations must remain clearly identified as hypotheses or illustrative information unless supported by actual observations from a separate, properly isolated analysis system.
+All behavioral interpretations must remain clearly identified as hypotheses (inferred, not observed) unless supported by actual observations from a separate, properly isolated analysis system. Every hypothesis needs a confidence label and the documented rule that produced it.
 
 ### E. Reporting Improvements
 
@@ -260,6 +261,27 @@ To maintain project quality, please follow these guidelines:
 10. Avoid committing generated files or unnecessary dependencies.
 11. Do not include private credentials, API keys, or sensitive information in commits.
 12. Clearly explain significant changes in your pull request.
+
+---
+
+### Running the tests and the quality gates
+
+```bash
+npm test            # unit + source-security + docs suites (Node 20+, no install step)
+npm run test:e2e    # headless-Chromium suites: pip install playwright && playwright install chromium
+python3 tools/screenshots.py   # regenerate README screenshots (only if the UI changed)
+```
+
+Before opening a pull request, make sure both commands pass. The suites enforce rules you should know about:
+
+- **Detection changes need tests** that show the evidence (exact offsets), a benign look-alike that must *not* match, and the user-facing wording. Never use real malware; build harmless synthetic bytes (see `tests/helpers.js`).
+- **No numeric scores or malware probabilities.** The assessment is rule-based and explained. Entropy, extensions and single keywords must stay weak signals.
+- **`findings.js` is the single source of truth** for exports, reports and saved cases. Add new report content there, not in the UI or the PDF writer, so every format stays consistent.
+- **Anything new that is persisted** must go through `cases.js`, which refuses binary data and honours the "no specimen text" option. Never store specimen bytes.
+- **`security.test.js` fails** on `eval`, HTML-insertion APIs, network APIs, inline scripts, a weakened CSP, remote resources, new dependencies, or a committed binary. Do not weaken these checks to make a change pass.
+- **The logo has one source of truth: `tools/make-logo.py`.** Never hand-edit `assets/*.svg` or the inline mark in `index.html`; change the generator and run it. `brand.test.js` fails if the files, the header, the favicon or the PDF banner drift apart. The wordmark must stay font-independent, and SVGs must stay inert (no script, style, image or external references).
+- **3D code lives in `viz3d.js`.** Keep the maths and data preparation pure and unit-tested; renderers must pause when hidden or when FX is off, must work without animation (a still picture), and must never pull in libraries, WebGL shaders from elsewhere, fonts or images from the network (the CSP forbids it). New motion must respect the FX switch and `prefers-reduced-motion`.
+- **`docs.test.js` fails** when the README drifts from the code (formats, combinations, tiers, limits, versions, links, suite names). Update the README in the same change.
 
 ---
 
@@ -321,10 +343,11 @@ When modifying or adding static analysis functionality, ensure that:
 - Findings are not presented as definitive malware verdicts.
 - Existing analysis functionality is preserved.
 
-### SHA-256 Fingerprinting
+### Fingerprinting (SHA-256, SHA-1, SHA-512)
 
 When modifying fingerprinting functionality:
 
+- SHA-1 and SHA-512 use the Web Crypto API. When it is unavailable, report them as unavailable; never substitute an approximation.
 - Ensure the hash is generated from the correct file contents.
 - Handle asynchronous operations appropriately.
 - Provide meaningful error messages when hashing fails.
@@ -387,7 +410,8 @@ It presents possible behavioral hypotheses based on detected static indicators.
 When modifying this section:
 
 - Clearly distinguish detected indicators from inferred behavior.
-- Do not present illustrative events as actual execution logs.
+- Never invent events. Every item must be a real analysis step, a detected fact, or an inference derived from detected indicators, and inferences must be marked as not observed.
+- Give every hypothesis a confidence label (low, moderate, high) that follows the documented rules, and list the detected facts it rests on.
 - Provide explanations for behavioral hypotheses.
 - Keep the timeline consistent with available evidence.
 - Avoid generating unsupported findings.
@@ -453,10 +477,9 @@ Use the following classifications:
 | Classification | Description |
 |---|---|
 | Detected Static | Information directly identified through file inspection. |
-| Inferred | Potential behavior suggested by available static indicators. |
-| Illustrative | Educational examples used to explain forensic interpretation. |
+| Inferred | Potential behavior suggested by available static indicators, with a confidence label and the rule behind it. |
 
-Never present inferred or illustrative information as confirmed runtime activity.
+Never present inferred information as confirmed runtime activity. There is no "illustrative" category: do not add invented examples, scenarios or sample events to results.
 
 ---
 
